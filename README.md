@@ -4,8 +4,10 @@
 
 ## Supported Models
 
-- **Gemma 4** (`gemma-4-31B-it`, `gemma-4-E4B-it`, `medgemma-2-e4b`)
-- **Qwen** (`Qwen2`, `Qwen2.5`, `Qwen3`, `Qwen3.8-Flash-Next`)
+- **Gemma 4 / Gemma 4 MoE** (`gemma-4-31B-it`, `gemma-4-E4B-it`, `gemma-4-26B-A4B-it`, `medgemma-2-e4b`, `medgemma-2-26b-a4b`)
+- **Gemma 3** (`translategemma-12b`, `gemma-3`)
+- **Qwen** (`Qwen2`, `Qwen2.5`, `Qwen3`, `Qwen3-Embedding`, `Qwen3-Reranker`, `Qwen3.8-Flash-Next`)
+- **GPT-OSS** (`gpt-oss-20b`, `gpt-oss-120b`)
 - **Llama / Mistral** (`Llama-3`, `Mistral`)
 
 ## Installation
@@ -105,4 +107,6 @@ print(resp.choices[0].message.content)
 - `GET /v1/models`
 - `POST /v1/chat/completions` (streaming & non-streaming, `stream_options.include_usage`, `chat_template_kwargs.enable_thinking`, `tools`)
 - `POST /v1/completions`
+- `POST /v1/embeddings`
+- `POST /v1/rerank` / `POST /score`
 - `GET /metrics`
