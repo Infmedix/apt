@@ -6,7 +6,7 @@
 
 - **Gemma 4 / Gemma 4 MoE** (`gemma-4-31B-it`, `gemma-4-E4B-it`, `gemma-4-26B-A4B-it`, `medgemma-2-e4b`, `medgemma-2-26b-a4b`)
 - **Gemma 3** (`medgemma-27b`, `translategemma-12b`, `gemma-3`)
-- **Qwen** (`Qwen2`, `Qwen2.5`, `Qwen3`, `Qwen3-Embedding`, `Qwen3-Reranker`, `Qwen3.5`, `Qwen3.8-27B`, `Qwen3.8-Flash-Next`, `Qwen4-35B-A3B-FP8`)
+- **Qwen** (`Qwen2`, `Qwen2.5`, `Qwen3`, `Qwen3-Embedding`, `Qwen3-Reranker`, `Qwen3.5`, `Qwen3.5-397B-A17B-NVFP4`, `Qwen3.6-35B-A3B`, `Qwen3.8-27B`, `Qwen3.8-Flash-Next`, `Qwen4-35B-A3B-FP8`)
 - **GPT-OSS** (`gpt-oss-20b`, `gpt-oss-120b`)
 - **Llama / Mistral** (`Llama-3`, `Mistral`)
 - **Multi-GPU Tensor Parallelism** (`--tensor-parallel-size N`)
