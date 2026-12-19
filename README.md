@@ -1,0 +1,108 @@
+# InfLLM
+
+**Infmedix LLM**
+
+## Supported Models
+
+- **Gemma 4** (`gemma-4-31B-it`, `gemma-4-E4B-it`, `medgemma-2-e4b`)
+- **Qwen** (`Qwen2`, `Qwen2.5`, `Qwen3`, `Qwen3.8-Flash-Next`)
+- **Llama / Mistral** (`Llama-3`, `Mistral`)
+
+## Installation
+
+### pip (PyPI)
+
+```bash
+pip install infllm
+infllm --version
+```
+
+### uv
+
+```bash
+uv tool install infllm
+uvx infllm --version
+```
+
+### APT (Ubuntu / Debian, amd64)
+
+```bash
+curl -fsSL https://infmedix.github.io/apt/gpg.key | sudo gpg --dearmor -o /usr/share/keyrings/infmedix.gpg
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/infmedix.gpg] https://infmedix.github.io/apt stable main" | sudo tee /etc/apt/sources.list.d/infmedix.list
+sudo apt update && sudo apt install infllm
+```
+
+### Docker
+
+```bash
+docker run --gpus all -p 8000:8000 \
+  -v /path/to/models:/models \
+  ghcr.io/infmedix/infllm:latest \
+  serve --model /models/your-model
+```
+
+### Cargo (Binary)
+
+```bash
+cargo binstall infllm-server
+```
+
+## Quickstart
+
+### Start an OpenAI-Compatible Server
+
+```bash
+infllm serve \
+  --model /path/to/model \
+  --served-model-name my-model \
+  --host 0.0.0.0 \
+  --port 8000
+```
+
+### Chat Completions (`curl`)
+
+```bash
+curl http://127.0.0.1:8000/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "my-model",
+    "messages": [{"role": "user", "content": "Hello!"}],
+    "max_tokens": 128,
+    "temperature": 0.7,
+    "stream": true
+  }'
+```
+
+### Python (`openai` SDK)
+
+```python
+from openai import OpenAI
+
+client = OpenAI(base_url="http://127.0.0.1:8000/v1", api_key="unused")
+resp = client.chat.completions.create(
+    model="my-model",
+    messages=[{"role": "user", "content": "Hello!"}],
+    max_tokens=128,
+)
+print(resp.choices[0].message.content)
+```
+
+### Common CLI Options
+
+| Option | Default | Description |
+|---|---|---|
+| `--model <PATH>` | (required) | Path to HuggingFace SafeTensors model directory |
+| `--served-model-name <NAME>` | directory name | Model ID exposed via `/v1/models` |
+| `--host <ADDR>` | `0.0.0.0` | HTTP bind address |
+| `--port <PORT>` | `8000` | HTTP port |
+| `--gpu-memory-utilization <FLOAT>` | `0.90` | Fraction of GPU memory reserved for KV cache |
+| `--max-num-seqs <N>` | `64` | Maximum concurrent sequences |
+| `--max-num-batched-tokens <N>` | `2048` | Maximum tokens per batch step |
+
+### Endpoints
+
+- `GET /health`
+- `GET /v1/models`
+- `POST /v1/chat/completions` (streaming & non-streaming, `stream_options.include_usage`, `chat_template_kwargs.enable_thinking`, `tools`)
+- `POST /v1/completions`
+- `GET /metrics`
