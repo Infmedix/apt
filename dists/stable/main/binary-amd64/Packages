@@ -1,16 +1,128 @@
 Package: infllm
-Version: 0.9.0
+Version: 0.10.0
+Architecture: amd64
+Maintainer: Infmedix <dev@infmedix.com>
+Installed-Size: 21710
+Depends: libc6 (>= 2.34)
+Filename: pool/main/infllm_0.10.0_amd64.deb
+Size: 4297100
+MD5sum: a0d6d141907c68e5bd0cf2920b0026c1
+SHA1: 12d63c82b61dec834ff10ed961406f21f2e91e4a
+SHA256: 051ff014077ef89d7f8cc846ecb78ca4806edbd5c63e9e1754ef45602a711554
 Section: utils
 Priority: optional
-Architecture: amd64
-Installed-Size: 21635
-Depends: libc6 (>= 2.34)
-Maintainer: Infmedix <dev@infmedix.com>
 Description: Infmedix LLM
  InfLLM - Infmedix LLM.
+
+Package: infllm
+Version: 0.3.0
+Architecture: amd64
+Maintainer: Infmedix <dev@infmedix.com>
+Installed-Size: 12863
+Depends: libc6 (>= 2.34)
+Filename: pool/main/i/infllm/infllm_0.3.0_amd64.deb
+Size: 2885350
+MD5sum: 06cae2935287c7feaccc7bfc110db57b
+SHA1: 8b6a8b1b06b1b8e510e318794edbd5bbc1e8c48f
+SHA256: 19c63150cd0a41c175323fbda922c665cb7a93c0cfc56873046002e59b534c9d
+Section: utils
+Priority: optional
+Description: Infmedix LLM
+ InfLLM - Infmedix LLM.
+
+Package: infllm
+Version: 0.4.0
+Architecture: amd64
+Maintainer: Infmedix <dev@infmedix.com>
+Installed-Size: 13466
+Depends: libc6 (>= 2.34)
+Filename: pool/main/i/infllm/infllm_0.4.0_amd64.deb
+Size: 2981018
+MD5sum: c8d68b0024e550dc17ba740664bc8789
+SHA1: 640b21866178fb2bbaaf5e533692f581dcd7a7a6
+SHA256: 473c0633d197987dd97703f6cb12d4d5e90fc6e78d8e2a6d0f8321970e9701a3
+Section: utils
+Priority: optional
+Description: Infmedix LLM
+ InfLLM - Infmedix LLM.
+
+Package: infllm
+Version: 0.5.0
+Architecture: amd64
+Maintainer: Infmedix <dev@infmedix.com>
+Installed-Size: 14136
+Depends: libc6 (>= 2.34)
+Filename: pool/main/i/infllm/infllm_0.5.0_amd64.deb
+Size: 3117370
+MD5sum: 48074b1df1ac81af2add45a9f61fa8fc
+SHA1: 626e4eebb67bc1f259af73436146d9b66b7c4020
+SHA256: a1e54e928fe94ae38b3723dcbce66b119313a181b9bdde0524a07ed5c9c3b98f
+Section: utils
+Priority: optional
+Description: Infmedix LLM
+ InfLLM - Infmedix LLM.
+
+Package: infllm
+Version: 0.6.0
+Architecture: amd64
+Maintainer: Infmedix <dev@infmedix.com>
+Installed-Size: 14797
+Depends: libc6 (>= 2.34)
+Filename: pool/main/i/infllm/infllm_0.6.0_amd64.deb
+Size: 3221808
+MD5sum: 705de3b37c0f70380416c4af7d506f7f
+SHA1: c18f0d75547b9e4cda099eb377d54ebc0aa51232
+SHA256: 40f151a06e00ce35de916aaf43e90498e5f5638b8beac739c052b60fbc058cae
+Section: utils
+Priority: optional
+Description: Infmedix LLM
+ InfLLM - Infmedix LLM.
+
+Package: infllm
+Version: 0.7.0
+Architecture: amd64
+Maintainer: Infmedix <dev@infmedix.com>
+Installed-Size: 15769
+Depends: libc6 (>= 2.34)
+Filename: pool/main/i/infllm/infllm_0.7.0_amd64.deb
+Size: 3318742
+MD5sum: 31aa0fb0b7f35fb3cffa9218eec8fb85
+SHA1: fe8dc1434550dcdcbebab1d195b191f9a523ce1a
+SHA256: a5b85aa6aa3065fe073908213387e30ecb7768bdc83429fab6ceec52431b64ac
+Section: utils
+Priority: optional
+Description: Infmedix LLM
+ InfLLM - Infmedix LLM.
+
+Package: infllm
+Version: 0.8.0
+Architecture: amd64
+Maintainer: Infmedix <dev@infmedix.com>
+Installed-Size: 21118
+Depends: libc6 (>= 2.34)
+Filename: pool/main/i/infllm/infllm_0.8.0_amd64.deb
+Size: 4204430
+MD5sum: f84d0e0aeb663956a76325f5daa2f30c
+SHA1: 4bcc9926900d86f0854cca583412f72c7bcf817e
+SHA256: c28aedf2ecdbcab92b3c422491cd87caec8ad0c362e77330ca34933c2c546dad
+Section: utils
+Priority: optional
+Description: Infmedix LLM
+ InfLLM - Infmedix LLM.
+
+Package: infllm
+Version: 0.9.0
+Architecture: amd64
+Maintainer: Infmedix <dev@infmedix.com>
+Installed-Size: 21635
+Depends: libc6 (>= 2.34)
 Filename: pool/main/i/infllm/infllm_0.9.0_amd64.deb
 Size: 4272452
 MD5sum: ac3a6705bb5ba91f6824426b00e1355c
+SHA1: a8ed4569c095c9c1c862c792b8abb249ed12ce4e
 SHA256: 90cd1c8a6c5f041e4620b40a356a5daed13f68324dca0e1571d712d9ee1c49b4
-SHA512: a06428a0b0ed900be79a345bff7d4ce642f4ecdf0be384f730a3a77ca01989380a465570d537b60de0412b3f1361b75c66479b70cd10c8175be98d3c7a8b11ce
+Section: utils
+Priority: optional
+Description: Infmedix LLM
+ InfLLM - Infmedix LLM.
 
