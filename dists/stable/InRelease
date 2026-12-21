@@ -5,30 +5,30 @@ Origin: Infmedix
 Label: Infmedix
 Suite: stable
 Codename: stable
-Version: 0.20.0
+Version: 0.21.0
 Architectures: amd64
 Components: main
 Description: Infmedix LLM
-Date: Mon, 21 Dec 2026 01:37:35 +0000
+Date: Mon, 21 Dec 2026 03:54:46 +0000
 MD5Sum:
- f78f2d6640d21d5dd0644a4dd2a2d67d              542 main/binary-amd64/Packages
- 620f535fb9a7ae0bc798e6fb924f39f9              395 main/binary-amd64/Packages.gz
+ 4a5479ea44c0a3447f9d02604257ac9c              542 main/binary-amd64/Packages
+ a7fe75be086d72368ab78bc66bf91bf4              390 main/binary-amd64/Packages.gz
 SHA256:
- 446e770efd5267826d0115da164f1d0769bd50fc03c03b7840b31f4bf3fca5f4              542 main/binary-amd64/Packages
- 0f883945bf2ce2004c7ce27d727c408f357c59894d3742a8bffac54efe4c582b              395 main/binary-amd64/Packages.gz
+ 5544140644d694c1f3b486d4387fe78f5c838dfe41649a4c2cca7e29b361c8aa              542 main/binary-amd64/Packages
+ bd87ee2496f1512614bcb95aa58b05fddeed491135144d3e93e6a345facc5b79              390 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE/1Mp+8RbP4xwohHu0C/ePo3tFvUFAmsogt8ACgkQ0C/ePo3t
-FvWRKg/8Dag/tjn3Rq85r01bQi0a+Pk6E2yfZjO7+gy282rVQJvmBzPaCEX7VMMn
-RdrUZYWgNmsTYY5rS3NcWRdB0unn1gw51uHZF3tx77CWGRi4X26qPtry89QDH66x
-0JFW+C/SXTuYog2sGV8z7HIm9qkijPtJMWPFMdyZvy30D66ttJTsalIXau1WzjK1
-F1mYeTxshucY7BAQgoAzd9n0ohJqtIpxVe43ETeeNY1aUrCblPguaul+I1PUsoOC
-OkeogpRVNWsBMXCrtFyM2qKUK6IMrfWc1AyjgJOaGtdYCEYk2NefrHBpQwgRG3Ng
-YA4fYZOFrPw2D01UGzNaJtNQZecA2izZWniytFwONS8aNWHckeenv1WvZWkf2hCa
-DAD2BGEMnjmgorP+fu8O7VaJcsXBqN4GaETY5ZEG8oREZa7rvpqZXkJDPQ0YRbJH
-rqdFO4Gymka9/0HHIuP4Q9hE8adZFvbGwMQtDOIT+g/dUzWzZwvwM6jW/2d5FWYK
-TewH8sfSnlERKNNxRNWguRGUz/f8brtSzQs5COCklfF7gHnJ9i52GN6cujN3JOjU
-8H8kf9OYp8uo2ufsOAcrbcE/ngun970W5j6C1i32DoiMp+ymRnJDWl4K0I8vnShb
-biHQzb8NhiGI/RA1XcufnSTjyxnWw75XvLBviBTw4RU2E0NKSxA=
-=HYdg
+iQIzBAEBCgAdFiEE/1Mp+8RbP4xwohHu0C/ePo3tFvUFAmsoowYACgkQ0C/ePo3t
+FvUvKA//Rjdcy7UKwC4V54WF5m1dwN5INjaWOxZA00Lz8hvOOuHQQPxhwBBfJcEe
+poOdsWYEIy23YP0Py4qlFOCkoUXdo4BXcZZjhZY2MXHj6/7RuKx+TBoXvycxA+Ga
+mTcyMe4iQpS+5Q/dZrojBOqkzpkxcsksAEI7QD0Izgts7PzhPAdvrYvmDzTLnYVG
+t1Fg6LEjHHObp7psZ8VKZNlWOCrBX/d7+Id73OlNd6NfbHnw6yAU9Z1zj3fxj12S
+d+QPIAGk/DLFxPfEBwm/ITX6H1G8FWgnDODkSSJGLEwncsAvoq3XWuXqqubaOx35
+zxqChkHd7oXJ2W3lJZfY44idEc5Gw763QpcyANs/MidwpnOyWUfoxMndLJf8IkHm
+N1Q6+4jYeAgi6KiH4otIzgG8MvXKarUnc9y6SbNDnMxEnORolJfhQ6BwJIMqsGYM
+oZLI2SEMrxoVNzQmpbqIcKkWJjx3JG7DGZJ6vcia28LGcqgMMSGh13g3KLLCupHY
+P8vELI6sRjjYqkOJo0GRyS4K5liNyZ7LlaUGdUIWh4tTCXAU1k80ZVCnHA7pQjDU
+oo8AUjZFBzDkKBH5qpstRHrezwuVdQjr6BF+yQM+6hF4KQf+xkUeMC0Rs7Tnoc1T
+bT36D1oyb5+h19Ds4UXfto7KX8g1rimMh38wf48KawWoolfz5EU=
+=H+ag
 -----END PGP SIGNATURE-----
