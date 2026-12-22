@@ -2,14 +2,14 @@ Origin: Infmedix
 Label: Infmedix
 Suite: stable
 Codename: stable
-Version: 0.25.1
+Version: 0.26.0
 Architectures: amd64
 Components: main
 Description: Infmedix LLM
-Date: Mon, 21 Dec 2026 23:20:48 +0000
+Date: Tue, 22 Dec 2026 00:24:29 +0000
 MD5Sum:
- 8c6980700c8a67848aef50fe86322848              542 main/binary-amd64/Packages
- e07a0c59899e68b32b6777e040287089              395 main/binary-amd64/Packages.gz
+ 550e28b55c6c3893c58e615f4eb59b62              542 main/binary-amd64/Packages
+ 3e3f28c126176c2dc27358dbd4dc25df              393 main/binary-amd64/Packages.gz
 SHA256:
- 83c9c619514e3419cfefdc65675f6af8e6ef0abc1a14a1abdaf6c144417bc116              542 main/binary-amd64/Packages
- 3e3c8bcf1daf24777f4486f80b8826da151446f861abdaa32a3f9aae9f7b3ecd              395 main/binary-amd64/Packages.gz
+ 40756ba2bb3be93c0150c17319788bb7fe4a12ec09d6ce4d91235cdfaefcb871              542 main/binary-amd64/Packages
+ 8c72b2ebac4648c7c8d0c223cd38b2a12a809187a38bd913ed090456070f5b2e              393 main/binary-amd64/Packages.gz
