@@ -1,16 +1,16 @@
 Package: infllm
-Version: 0.28.0
+Version: 0.29.0
 Section: utils
 Priority: optional
 Architecture: amd64
-Installed-Size: 23005
+Installed-Size: 25461
 Depends: libc6 (>= 2.34)
 Maintainer: Infmedix <dev@infmedix.com>
 Description: Infmedix LLM
  InfLLM - Infmedix LLM.
-Filename: pool/main/i/infllm/infllm_0.28.0_amd64.deb
-Size: 8094018
-MD5sum: 5a7a84f316e74844f696160dffd13d81
-SHA256: cec35206a773995cb9e5659265ef3fb2f09c6d1c38a4b4d31529f8e53cdf35f8
-SHA512: 675a784b9be940c5b8f1953b182afe5a7fc8cd8c722019aa58d5b50b6278553e7cf2b6cc70bbd07f6de9f18f81698d5cf09cdf152273f413024a5427c31d1619
+Filename: pool/main/i/infllm/infllm_0.29.0_amd64.deb
+Size: 9578354
+MD5sum: aaa2122ae9d59b557c354edcef8dc701
+SHA256: fb7686b8f866be4fe0e0e8426ab9435b2a0c91d882b81ca1b7f45411cb34bec1
+SHA512: 56cfc65a8cf0e007f60bfa0eb3f60e6725a00cc97b31a8647cb6f598c797b2a8097e7dcfcd8a0cc421267686e44c376a8424db5803104bc9c50d210a62472998
 
