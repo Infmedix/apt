@@ -1,33 +1,34 @@
 -----BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA256
+Hash: SHA512
 
 Origin: Infmedix
 Label: Infmedix
 Suite: stable
 Codename: stable
+Version: 0.33.0
 Architectures: amd64
 Components: main
 Description: Infmedix LLM
-Date: Thu, 24 Dec 2026 00:19:37 UTC
+Date: Thu, 24 Dec 2026 04:30:34 +0000
 MD5Sum:
- f7775f553031fe1deff65597dae8caf1              452 main/binary-amd64/Packages
- d41f623430349c3f9e9fb4b06aaab368              348 main/binary-amd64/Packages.gz
+ 7f2c177e89bc4140ccc0404575bd3fa4              543 main/binary-amd64/Packages
+ 928c61d2644766df27a0abbd627da798              395 main/binary-amd64/Packages.gz
 SHA256:
- 0a8b585ff1fb8760a1c9c66027cc776a51034c50291ca8077345163cb04f050b              452 main/binary-amd64/Packages
- b785df8fdf648f8613cf45e23bc58a95f0e2ffd758f3c53ce8c0d3baace5b9f2              348 main/binary-amd64/Packages.gz
+ f6f7c5380087a25e4b77c768a41181cd01ed455fadaf6595917e63243ac958f0              543 main/binary-amd64/Packages
+ 83dc8f049c26c5e5fcfd4ca1cc24b3ce969e7d4af4a899d88303b452ec1f089b              395 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCAAdFiEE/1Mp+8RbP4xwohHu0C/ePo3tFvUFAmssZRkACgkQ0C/ePo3t
-FvVNxQ//RzUY8QKiigLqlW9BQB+biKQjG2UfOmiTp47nmxmEioyKc+5SqI+bb9RO
-fEePHFNyaiW6hCBXapQ/rauVthit0q+jGxiT/o61+6EVrTr3SBDg4KV6xDM4wi49
-pVYFh4u4AZ6fzwXQjopn3fq7bv3oHxHLfWNNMjYKtpgnuS6IF2ZNAYp13jxUreCr
-TVaOabl2s+Qma0N8ntvo5qp5LVhy494l1eyIyEF1jOYEmxDYKdH00CXoKpC8jIU9
-mMWVTgoimKFm4srXkyDHtvIW04QPQMXtqDwFAVumDEPcsR1aEDTJ15N64i7DBkXv
-eXAsmJhgNDr1mTrSRxYPxxU8tYa9d99cEpjGEZaBmWtHSAg6LdmVM0hPlNGg5JBs
-+uKGBeaJkY4m954w7XtvkmlkRff1wEBk+h6RR6LTJnVQh+HlTmGnbN8q0JqfFoU+
-07oLnrYLyG5tyZ3qd2Dd9Jgf+f03el84CuC3YkPAn/K1urM2pwnAXm0eRZk+z/2E
-KUadtdUKgvA87FhoYfG/thZNLvLte+Mhq+FY7o26BpvWc/LQVnlyGT7P/n0F52rS
-Yy+xbUMZ8amKFYLMlYuAnFjJdvlGLf6iuaOkDY9R1Ylnvy08MlfP+RReIT67R4Ao
-k4sNjKcDPEImDdxRqWBW8jqoSQDiOwLmbRFdYPSIsnss5x2Ls9E=
-=nBog
+iQIzBAEBCgAdFiEE/1Mp+8RbP4xwohHu0C/ePo3tFvUFAmssn+oACgkQ0C/ePo3t
+FvX0dA/+JSt7QupM1Z1vBNc7/Riii+hTg3dWvRDcdVdvBsUM+YVXZ04vZfmHC67I
+9GQil+TzVfchJ3wQgp5dRlIjyJXPhBzlDeovBgVjWgYIv+Nzme2H1y82yf1+2nOa
+SRgEIEJ5PIDQwGHWIeHPVZXKXPagg7fpJM4td1grPnY0Nk57ayTvpIzI+0rpS+nc
+eJQsyS4BDW/DsVW/SUBzCBkAF/HxGLZV8UDmUlmFEekEbV7kibfKjI1cESEXGlWU
+waW/qiLJ9YwEAL9rBJTRjoo9JDFRUYQI96wt3vvOckaNmEvfu16TtD+QJ55hj+0v
+TgSuRO0wMEAxICgKXgNqhRTlhpJPT1dxdv31yImEXp8H4vhvJYa8n8ba/iWJobFi
+/pMjCjWWtIrHsQJh02jrgNpsIYuU8x+9/MJv8De/bklpB4JyK4eTfDkzG76HwTTB
+YQ6v3P6LWhM6+JsY9G+5pwGScEsBDaSJH8UOVqB3W0u970UMEg65Mm067l4DKmYD
+U8Yge0uEdWo3bZpiSRoBKk2SjgY4iWK70dkMGyGKtvOA3zJLRF8g39yL5tFKv5N2
+IVxGY8Cu38tamnENeYB7MGvb2YCIdaFiD0ZPpy39NhffdDxCheWUVwLGggNl+02a
+xBth+6QPbdZI8hmKKdcCgzE8NOIoZyFxLxeOGpTxm79ElWIjKSQ=
+=sBku
 -----END PGP SIGNATURE-----
